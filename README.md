@@ -1,16 +1,43 @@
 # rick_and_morty_app
 
-A new Flutter project.
 
-## Getting Started
+пет проект на Flutter, которое загружает список
+персонажей мультсериала "Рик и Морти" с публичного API. Приложение позволяет добавлять персонажей в избранное и обеспечивает оффлайн-доступ к данным.
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+## Запуск проекта
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### 1. Предварительные требования
+- Flutter SDK (>=3.0.0)
+- Android Studio / VS Code
+- Эмулятор iOS/Android или физическое устройство
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# Выполненные требования:
+- [x] **Главный экран** со списком персонажей в виде карточек
+- [x] **Карточка персонажа** содержит: изображение, имя, статус, вид, локацию
+- [x] **Кнопка "избранное"** (заполненная звезда = в избранном)
+- [x] **Экран "Избранное"** с сохраненными персонажами
+- [x] **Сортировка** избранного (по имени, статусу, виду)
+- [x] **Удаление** из избранного (свайп или кнопка)
+- [x] **Навигация** через BottomNavigationBar
+- [x] **Пагинация** (подгрузка при скролле)
+- [x] **Кеширование** данных для оффлайн-доступа
+- [x] **Сохранение избранного** между сессиями
+
+## Дополнительно:
+- 🎨 **Анимации** переключения избранного
+- 📱 **Адаптивный UI** для разных размеров экрана
+- 🔄 **Pull-to-refresh** на главном экране
+- 🌐 **Обработка ошибок** сети
+- 💾 **Кеширование изображений**
+
+## 🛠Технологии
+
+- **Flutter 3.38.6** (Dart 3.10.7)
+- **State Management**: BLoC (Cubit)
+- **Локальное хранилище**: Hive + SharedPreferences
+- **Сеть**: Dio для HTTP запросов
+- **Кеширование изображений**: cached_network_image
+- **Архитектура**: Clean Architecture (Data-Domain-Presentation)
+
+
